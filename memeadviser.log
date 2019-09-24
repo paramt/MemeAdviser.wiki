@@ -32533,3 +32533,42 @@ WARNING  2019-09-24 14:32:16,774: An error occured while sending a PM to weirdot
 INFO     2019-09-24 14:36:05,057: Sent PMs to 219 subscribers
 INFO     2019-09-24 14:36:06,288: Removed ev3commander from subscribed.txt
 INFO     2019-09-24 17:14:06,970: Added GreenRainwaterGutter to subscribed.txt
+DEBUG    2019-09-24 20:39:02,784: Fetching: GET https://oauth.reddit.com/r/MemeEconomy/hot
+DEBUG    2019-09-24 20:39:02,784: Data: None
+DEBUG    2019-09-24 20:39:02,784: Params: {'limit': 100, 'raw_json': 1}
+DEBUG    2019-09-24 20:39:02,785: Starting new HTTPS connection (1): www.reddit.com
+DEBUG    2019-09-24 20:39:03,242: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-09-24 20:39:03,249: Starting new HTTPS connection (1): oauth.reddit.com
+DEBUG    2019-09-24 20:39:04,315: https://oauth.reddit.com:443 "GET /r/MemeEconomy/hot?limit=100&raw_json=1 HTTP/1.1" 200 55127
+DEBUG    2019-09-24 20:39:04,331: Response: 200 (55127 bytes)
+DEBUG    2019-09-24 20:39:04,373: Fetching: GET https://oauth.reddit.com/user/MemeAdviser/comments
+DEBUG    2019-09-24 20:39:04,373: Data: None
+DEBUG    2019-09-24 20:39:04,373: Params: {'sort': 'new', 'limit': 1, 'raw_json': 1}
+DEBUG    2019-09-24 20:39:04,373: Sleeping: 0.06 seconds prior to call
+DEBUG    2019-09-24 20:39:04,529: https://oauth.reddit.com:443 "GET /user/MemeAdviser/comments?sort=new&limit=1&raw_json=1 HTTP/1.1" 200 1400
+DEBUG    2019-09-24 20:39:04,530: Response: 200 (1400 bytes)
+DEBUG    2019-09-24 20:39:04,531: Fetching: GET https://oauth.reddit.com/message/unread/
+DEBUG    2019-09-24 20:39:04,532: Data: None
+DEBUG    2019-09-24 20:39:04,532: Params: {'mark': False, 'limit': 100, 'raw_json': 1}
+DEBUG    2019-09-24 20:39:04,532: Sleeping: 0.10 seconds prior to call
+DEBUG    2019-09-24 20:39:07,282: https://oauth.reddit.com:443 "GET /message/unread/?mark=False&limit=100&raw_json=1 HTTP/1.1" 200 720
+DEBUG    2019-09-24 20:39:07,284: Response: 200 (720 bytes)
+DEBUG    2019-09-24 20:39:07,285: Fetching: POST https://oauth.reddit.com/api/comment/
+DEBUG    2019-09-24 20:39:07,285: Data: [('api_type', 'json'), ('text', "> Subscribe \n\n You've subscribed to MemeAdviser! To unsubscribe, reply with 'Unsubscribe'"), ('thing_id', 't4_j5qcrw')]
+DEBUG    2019-09-24 20:39:07,285: Params: {'raw_json': 1}
+DEBUG    2019-09-24 20:39:07,286: Sleeping: 0.10 seconds prior to call
+DEBUG    2019-09-24 20:39:08,366: https://oauth.reddit.com:443 "POST /api/comment/?raw_json=1 HTTP/1.1" 200 467
+DEBUG    2019-09-24 20:39:08,367: Response: 200 (467 bytes)
+INFO     2019-09-24 20:39:08,368: Added ShadowPengyn to subscribed.txt
+DEBUG    2019-09-24 20:39:08,368: Fetching: POST https://oauth.reddit.com/api/read_message/
+DEBUG    2019-09-24 20:39:08,368: Data: [('api_type', 'json'), ('id', 't4_j5qcrw')]
+DEBUG    2019-09-24 20:39:08,368: Params: {'raw_json': 1}
+DEBUG    2019-09-24 20:39:08,369: Sleeping: 0.10 seconds prior to call
+DEBUG    2019-09-24 20:39:08,717: https://oauth.reddit.com:443 "POST /api/read_message/?raw_json=1 HTTP/1.1" 200 2
+DEBUG    2019-09-24 20:39:08,718: Response: 200 (2 bytes)
+DEBUG    2019-09-24 20:40:02,918: Fetching: GET https://oauth.reddit.com/r/MemeEconomy/hot
+DEBUG    2019-09-24 20:40:02,918: Data: None
+DEBUG    2019-09-24 20:40:02,918: Params: {'limit': 100, 'raw_json': 1}
+DEBUG    2019-09-24 20:40:02,920: Starting new HTTPS connection (1): www.reddit.com
+DEBUG    2019-09-24 20:40:03,400: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-09-24 20:40:03,404: Starting new HTTPS connection (1): oauth.reddit.com
