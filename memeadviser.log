@@ -314564,3 +314564,104 @@ DEBUG    2019-10-04 07:05:03,079: Data: None
 DEBUG    2019-10-04 07:05:03,079: Params: {'limit': 100, 'raw_json': 1}
 DEBUG    2019-10-04 07:05:03,081: Starting new HTTPS connection (1): www.reddit.com
 DEBUG    2019-10-04 07:05:03,542: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-10-04 07:05:03,548: Starting new HTTPS connection (1): oauth.reddit.com
+DEBUG    2019-10-04 07:05:04,268: https://oauth.reddit.com:443 "GET /r/MemeEconomy/hot?limit=100&raw_json=1 HTTP/1.1" 200 50804
+DEBUG    2019-10-04 07:05:04,279: Response: 200 (50804 bytes)
+DEBUG    2019-10-04 07:05:04,305: Fetching: GET https://oauth.reddit.com/user/MemeAdviser/comments
+DEBUG    2019-10-04 07:05:04,305: Data: None
+DEBUG    2019-10-04 07:05:04,305: Params: {'sort': 'new', 'limit': 1, 'raw_json': 1}
+DEBUG    2019-10-04 07:05:04,305: Sleeping: 0.48 seconds prior to call
+DEBUG    2019-10-04 07:05:04,888: https://oauth.reddit.com:443 "GET /user/MemeAdviser/comments?sort=new&limit=1&raw_json=1 HTTP/1.1" 200 1379
+DEBUG    2019-10-04 07:05:04,890: Response: 200 (1379 bytes)
+DEBUG    2019-10-04 07:05:04,891: Fetching: GET https://oauth.reddit.com/message/unread/
+DEBUG    2019-10-04 07:05:04,891: Data: None
+DEBUG    2019-10-04 07:05:04,892: Params: {'mark': False, 'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:05:04,892: Sleeping: 0.51 seconds prior to call
+DEBUG    2019-10-04 07:05:06,426: https://oauth.reddit.com:443 "GET /message/unread/?mark=False&limit=100&raw_json=1 HTTP/1.1" 200 906
+DEBUG    2019-10-04 07:05:06,427: Response: 200 (906 bytes)
+DEBUG    2019-10-04 07:06:03,059: Fetching: GET https://oauth.reddit.com/r/MemeEconomy/hot
+DEBUG    2019-10-04 07:06:03,059: Data: None
+DEBUG    2019-10-04 07:06:03,059: Params: {'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:06:03,061: Starting new HTTPS connection (1): www.reddit.com
+DEBUG    2019-10-04 07:06:03,540: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-10-04 07:06:03,547: Starting new HTTPS connection (1): oauth.reddit.com
+DEBUG    2019-10-04 07:06:04,323: https://oauth.reddit.com:443 "GET /r/MemeEconomy/hot?limit=100&raw_json=1 HTTP/1.1" 200 50773
+DEBUG    2019-10-04 07:06:04,343: Response: 200 (50773 bytes)
+DEBUG    2019-10-04 07:06:04,385: Fetching: GET https://oauth.reddit.com/user/MemeAdviser/comments
+DEBUG    2019-10-04 07:06:04,386: Data: None
+DEBUG    2019-10-04 07:06:04,386: Params: {'sort': 'new', 'limit': 1, 'raw_json': 1}
+DEBUG    2019-10-04 07:06:04,386: Sleeping: 0.37 seconds prior to call
+DEBUG    2019-10-04 07:06:04,845: https://oauth.reddit.com:443 "GET /user/MemeAdviser/comments?sort=new&limit=1&raw_json=1 HTTP/1.1" 200 1378
+DEBUG    2019-10-04 07:06:04,846: Response: 200 (1378 bytes)
+DEBUG    2019-10-04 07:06:04,847: Fetching: GET https://oauth.reddit.com/message/unread/
+DEBUG    2019-10-04 07:06:04,847: Data: None
+DEBUG    2019-10-04 07:06:04,847: Params: {'mark': False, 'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:06:04,848: Sleeping: 0.41 seconds prior to call
+DEBUG    2019-10-04 07:06:05,463: https://oauth.reddit.com:443 "GET /message/unread/?mark=False&limit=100&raw_json=1 HTTP/1.1" 200 903
+DEBUG    2019-10-04 07:06:05,464: Response: 200 (903 bytes)
+DEBUG    2019-10-04 07:07:02,626: Fetching: GET https://oauth.reddit.com/r/MemeEconomy/hot
+DEBUG    2019-10-04 07:07:02,626: Data: None
+DEBUG    2019-10-04 07:07:02,626: Params: {'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:07:02,628: Starting new HTTPS connection (1): www.reddit.com
+DEBUG    2019-10-04 07:07:03,096: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-10-04 07:07:03,102: Starting new HTTPS connection (1): oauth.reddit.com
+DEBUG    2019-10-04 07:07:03,924: https://oauth.reddit.com:443 "GET /r/MemeEconomy/hot?limit=100&raw_json=1 HTTP/1.1" 200 50776
+DEBUG    2019-10-04 07:07:03,939: Response: 200 (50776 bytes)
+DEBUG    2019-10-04 07:07:03,980: Fetching: GET https://oauth.reddit.com/user/MemeAdviser/comments
+DEBUG    2019-10-04 07:07:03,980: Data: None
+DEBUG    2019-10-04 07:07:03,980: Params: {'sort': 'new', 'limit': 1, 'raw_json': 1}
+DEBUG    2019-10-04 07:07:03,980: Sleeping: 0.27 seconds prior to call
+DEBUG    2019-10-04 07:07:04,352: https://oauth.reddit.com:443 "GET /user/MemeAdviser/comments?sort=new&limit=1&raw_json=1 HTTP/1.1" 200 1379
+DEBUG    2019-10-04 07:07:04,354: Response: 200 (1379 bytes)
+DEBUG    2019-10-04 07:07:04,355: Fetching: GET https://oauth.reddit.com/message/unread/
+DEBUG    2019-10-04 07:07:04,355: Data: None
+DEBUG    2019-10-04 07:07:04,355: Params: {'mark': False, 'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:07:04,355: Sleeping: 0.30 seconds prior to call
+DEBUG    2019-10-04 07:07:04,866: https://oauth.reddit.com:443 "GET /message/unread/?mark=False&limit=100&raw_json=1 HTTP/1.1" 200 906
+DEBUG    2019-10-04 07:07:04,867: Response: 200 (906 bytes)
+DEBUG    2019-10-04 07:08:03,082: Fetching: GET https://oauth.reddit.com/r/MemeEconomy/hot
+DEBUG    2019-10-04 07:08:03,082: Data: None
+DEBUG    2019-10-04 07:08:03,082: Params: {'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:08:03,084: Starting new HTTPS connection (1): www.reddit.com
+DEBUG    2019-10-04 07:08:06,115: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-10-04 07:08:06,122: Starting new HTTPS connection (1): oauth.reddit.com
+DEBUG    2019-10-04 07:08:07,013: https://oauth.reddit.com:443 "GET /r/MemeEconomy/hot?limit=100&raw_json=1 HTTP/1.1" 200 50736
+DEBUG    2019-10-04 07:08:07,032: Response: 200 (50736 bytes)
+DEBUG    2019-10-04 07:08:07,072: Fetching: GET https://oauth.reddit.com/user/MemeAdviser/comments
+DEBUG    2019-10-04 07:08:07,072: Data: None
+DEBUG    2019-10-04 07:08:07,072: Params: {'sort': 'new', 'limit': 1, 'raw_json': 1}
+DEBUG    2019-10-04 07:08:07,072: Sleeping: 0.16 seconds prior to call
+DEBUG    2019-10-04 07:08:07,342: https://oauth.reddit.com:443 "GET /user/MemeAdviser/comments?sort=new&limit=1&raw_json=1 HTTP/1.1" 200 1379
+DEBUG    2019-10-04 07:08:07,343: Response: 200 (1379 bytes)
+DEBUG    2019-10-04 07:08:07,344: Fetching: GET https://oauth.reddit.com/message/unread/
+DEBUG    2019-10-04 07:08:07,344: Data: None
+DEBUG    2019-10-04 07:08:07,344: Params: {'mark': False, 'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:08:07,344: Sleeping: 0.20 seconds prior to call
+DEBUG    2019-10-04 07:08:07,668: https://oauth.reddit.com:443 "GET /message/unread/?mark=False&limit=100&raw_json=1 HTTP/1.1" 200 901
+DEBUG    2019-10-04 07:08:07,670: Response: 200 (901 bytes)
+DEBUG    2019-10-04 07:09:02,875: Fetching: GET https://oauth.reddit.com/r/MemeEconomy/hot
+DEBUG    2019-10-04 07:09:02,876: Data: None
+DEBUG    2019-10-04 07:09:02,876: Params: {'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:09:02,877: Starting new HTTPS connection (1): www.reddit.com
+DEBUG    2019-10-04 07:09:03,342: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-10-04 07:09:03,349: Starting new HTTPS connection (1): oauth.reddit.com
+DEBUG    2019-10-04 07:09:04,157: https://oauth.reddit.com:443 "GET /r/MemeEconomy/hot?limit=100&raw_json=1 HTTP/1.1" 200 50767
+DEBUG    2019-10-04 07:09:04,176: Response: 200 (50767 bytes)
+DEBUG    2019-10-04 07:09:04,217: Fetching: GET https://oauth.reddit.com/user/MemeAdviser/comments
+DEBUG    2019-10-04 07:09:04,217: Data: None
+DEBUG    2019-10-04 07:09:04,217: Params: {'sort': 'new', 'limit': 1, 'raw_json': 1}
+DEBUG    2019-10-04 07:09:04,217: Sleeping: 0.06 seconds prior to call
+DEBUG    2019-10-04 07:09:04,371: https://oauth.reddit.com:443 "GET /user/MemeAdviser/comments?sort=new&limit=1&raw_json=1 HTTP/1.1" 200 1378
+DEBUG    2019-10-04 07:09:04,373: Response: 200 (1378 bytes)
+DEBUG    2019-10-04 07:09:04,374: Fetching: GET https://oauth.reddit.com/message/unread/
+DEBUG    2019-10-04 07:09:04,374: Data: None
+DEBUG    2019-10-04 07:09:04,374: Params: {'mark': False, 'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:09:04,374: Sleeping: 0.10 seconds prior to call
+DEBUG    2019-10-04 07:09:04,606: https://oauth.reddit.com:443 "GET /message/unread/?mark=False&limit=100&raw_json=1 HTTP/1.1" 200 903
+DEBUG    2019-10-04 07:09:04,607: Response: 200 (903 bytes)
+DEBUG    2019-10-04 07:10:02,837: Fetching: GET https://oauth.reddit.com/r/MemeEconomy/hot
+DEBUG    2019-10-04 07:10:02,837: Data: None
+DEBUG    2019-10-04 07:10:02,837: Params: {'limit': 100, 'raw_json': 1}
+DEBUG    2019-10-04 07:10:02,839: Starting new HTTPS connection (1): www.reddit.com
+DEBUG    2019-10-04 07:10:03,295: https://www.reddit.com:443 "POST /api/v1/access_token HTTP/1.1" 200 118
+DEBUG    2019-10-04 07:10:03,302: Starting new HTTPS connection (1): oauth.reddit.com
